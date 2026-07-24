@@ -1,0 +1,35 @@
+# C / C++ Output Binaries & Objects
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.exe
+*.a
+*.lib
+backend/server
+backend/server.exe
+
+# Node / Vue / Vite Build Artifacts
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+frontend/.vite/
+package-lock.json
+yarn-error.log
+yarn-debug.log*
+npm-debug.log*
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.user
+
+# OS Specific
+.DS_Store
+Thumbs.db
